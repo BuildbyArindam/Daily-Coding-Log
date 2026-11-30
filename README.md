@@ -2,16 +2,16 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:8957e5&height=220&section=header&text=Daily%20Coding%20Log&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=One%20problem%20at%20a%20time.%20Every%20single%20day.&descAlignY=58&descSize=18" width="100%"/>
 
-<a href="https://github.com/BuildbyArindam"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=1%2C835+solutions+committed+and+counting;8+platforms+%7C+Python+%7C+JavaScript+%7C+Java+%7C+SQL;Consistency+over+intensity+%F0%9F%9A%80"/></a>
+<a href="https://github.com/BuildbyArindam"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=1%2C836+solutions+committed+and+counting;8+platforms+%7C+Python+%7C+JavaScript+%7C+Java+%7C+SQL;Consistency+over+intensity+%F0%9F%9A%80"/></a>
 
-![Solutions](https://img.shields.io/badge/Solutions%20Uploaded-1835-1f6feb?style=for-the-badge&logo=github&logoColor=white)
+![Solutions](https://img.shields.io/badge/Solutions%20Uploaded-1836-1f6feb?style=for-the-badge&logo=github&logoColor=white)
 ![Platforms](https://img.shields.io/badge/Platforms-8-8957e5?style=for-the-badge)
 ![Streak](https://img.shields.io/badge/Current%20Streak-25%20days-f78166?style=for-the-badge)
 ![Active](https://img.shields.io/badge/Active%20Days-106-3fb950?style=for-the-badge)
-![Hard](https://img.shields.io/badge/Hard%20Solved-384-f85149?style=for-the-badge)
+![Hard](https://img.shields.io/badge/Hard%20Solved-385-f85149?style=for-the-badge)
 
 <img src="https://img.shields.io/badge/Python-1533-3776AB?style=for-the-badge&logo=python&logoColor=white" height="40"/>
-<img src="https://img.shields.io/badge/C++-158-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" height="40"/>
+<img src="https://img.shields.io/badge/C++-159-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" height="40"/>
 <img src="https://img.shields.io/badge/JavaScript-73-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" height="40"/>
 <img src="https://img.shields.io/badge/Java-32-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" height="40"/>
 <img src="https://img.shields.io/badge/SQL-39-4479A1?style=for-the-badge&logo=mysql&logoColor=white" height="40"/>
@@ -24,7 +24,7 @@
 
 | 🧮 Solutions in repo | 🟢 Easy | 🟡 Medium | 🔴 Hard | 📅 Active days | 🔥 Longest streak |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| **1,835** | **747** | **648** | **384** | **106** | **81 days** |
+| **1,836** | **747** | **648** | **385** | **106** | **81 days** |
 
 > 📆 Logging window: **15 Aug 2026 → 29 Nov 2026** &nbsp;•&nbsp; Every file has a header with problem link, date, difficulty, topics, approach and complexity.
 
@@ -75,7 +75,7 @@ Daily-Coding-Log/
 └── DSA-Practice/
     ├── CodeChef/        # 520 solutions
     ├── HackerEarth/     # 372 solutions
-    ├── LeetCode/        # 284 solutions
+    ├── LeetCode/        # 285 solutions
     ├── Code360/         # 193 solutions
     ├── FreeCodeCamp/    # 184 solutions
     ├── Codeforces/      # 108 solutions
@@ -93,13 +93,13 @@ Daily-Coding-Log/
 |:--|--:|:--|--:|--:|--:|--:|--:|
 | [CodeChef](https://www.codechef.com/users/amahapatra2004) | **520** | `███░░░░░░░░░` 28% | 142 | 194 | 160 | 137 | 29 |
 | [HackerEarth](https://www.hackerearth.com/@mahapatraarindam4/) | **372** | `██░░░░░░░░░░` 20% | 154 | 223 | 121 | 15 | 13 |
-| [LeetCode](https://leetcode.com/u/0Arindam0_/) | **284** | `██░░░░░░░░░░` 15% | 1,599 | 76 | 91 | 117 | 0 |
+| [LeetCode](https://leetcode.com/u/0Arindam0_/) | **285** | `██░░░░░░░░░░` 16% | 1,599 | 76 | 91 | 118 | 0 |
 | [Code360](https://www.naukri.com/code360/profile/fd676eb2-50b1-413c-aeea-3e8ea44e0a46) | **193** | `█░░░░░░░░░░░` 11% | 111 | 89 | 70 | 34 | 0 |
 | [FreeCodeCamp](https://www.freecodecamp.org/fccdee8d2f5-58e1-4b09-9d09-2e7dafec471b) | **184** | `█░░░░░░░░░░░` 10% | 300 | 116 | 60 | 2 | 6 |
 | [Codeforces](https://codeforces.com/profile/mahapatraarindam4) | **108** | `█░░░░░░░░░░░` 6% | 217 | 19 | 50 | 35 | 4 |
 | [Unstop](https://unstop.com/u/arindmah7062) | **96** | `█░░░░░░░░░░░` 5% | 668 | 11 | 51 | 32 | 2 |
 | [GeeksforGeeks](https://www.geeksforgeeks.org/user/subirouynn/) | **78** | `█░░░░░░░░░░░` 4% | 1,315 | 19 | 45 | 12 | 2 |
-| **Total** | **1,835** | | | **747** | **648** | **384** | **56** |
+| **Total** | **1,836** | | | **747** | **648** | **385** | **56** |
 
 _HackerRank (400 solved on the site) has no folder in this repo yet._
 
@@ -109,7 +109,7 @@ _HackerRank (400 solved on the site) has no folder in this repo yet._
 pie showData title Difficulty distribution (all platforms)
     "Easy" : 747
     "Medium" : 648
-    "Hard" : 384
+    "Hard" : 385
     "Unrated" : 56
 ```
 
@@ -124,14 +124,14 @@ pie showData title Difficulty distribution (all platforms)
 | Topic | Solutions | Distribution |
 |:--|--:|:--|
 | Implementation & Simulation | **560** | `████████████████████████` |
-| Arrays & Prefix Sums | **500** | `█████████████████████░░░` |
+| Arrays & Prefix Sums | **501** | `█████████████████████░░░` |
 | Math & Number Theory | **441** | `███████████████████░░░░░` |
-| Sorting & Searching | **382** | `████████████████░░░░░░░░` |
+| Sorting & Searching | **383** | `████████████████░░░░░░░░` |
 | Hashing & Maps | **281** | `████████████░░░░░░░░░░░░` |
 | Strings | **260** | `███████████░░░░░░░░░░░░░` |
-| Greedy | **241** | `██████████░░░░░░░░░░░░░░` |
+| Greedy | **242** | `██████████░░░░░░░░░░░░░░` |
 | Trees | **221** | `█████████░░░░░░░░░░░░░░░` |
-| Stacks, Queues & Heaps | **189** | `████████░░░░░░░░░░░░░░░░` |
+| Stacks, Queues & Heaps | **190** | `████████░░░░░░░░░░░░░░░░` |
 | Dynamic Programming | **185** | `████████░░░░░░░░░░░░░░░░` |
 | Graphs | **177** | `████████░░░░░░░░░░░░░░░░` |
 | Two Pointers & Sliding Window | **141** | `██████░░░░░░░░░░░░░░░░░░` |
@@ -204,17 +204,17 @@ pie showData title Difficulty distribution (all platforms)
 | 2026-11-25 | LeetCode | 3108 Minimum Cost Walk in Weighted Graph | 🔴 Hard | [Code](https://github.com/BuildbyArindam/Daily-Coding-Log/blob/main/DSA-Practice/LeetCode/Hard/3108_Minimum_Cost_Walk_in_Weighted_Graph.cpp) |
 | 2026-11-25 | LeetCode | 2953 Count Complete Substrings | 🔴 Hard | [Code](https://github.com/BuildbyArindam/Daily-Coding-Log/blob/main/DSA-Practice/LeetCode/Hard/2953_Count_Complete_Substrings.py) |
 | 2026-11-25 | LeetCode | 2577 Minimum Time to Visit a Cell In a Grid | 🔴 Hard | [Code](https://github.com/BuildbyArindam/Daily-Coding-Log/blob/main/DSA-Practice/LeetCode/Hard/2577_Minimum_Time_to_Visit_a_Cell_In_a_Grid.cpp) |
-| 2026-11-25 | LeetCode | 2127 Maximum Employees to Be Invited to a Meeting | 🔴 Hard | [Code](https://github.com/BuildbyArindam/Daily-Coding-Log/blob/main/DSA-Practice/LeetCode/Hard/2127_Maximum_Employees_to_Be_Invited_to_a_Meeting.cpp) |
+| 2026-11-25 | LeetCode | 2551 Put Marbles in Bags | 🔴 Hard | [Code](https://github.com/BuildbyArindam/Daily-Coding-Log/blob/main/DSA-Practice/LeetCode/Hard/2551_Put_Marbles_in_Bags.cpp) |
 
 ---
 
 ## 🎯 Goals
 
 - [x] Reach 1,000 solutions in this repo
-- [ ] Reach 2,000 solutions in this repo (**1,835** so far)
+- [ ] Reach 2,000 solutions in this repo (**1,836** so far)
 - [ ] Reach 3,000 solutions in this repo
-- [ ] Upload 500 LeetCode solutions (**284** so far)
-- [ ] Solve 500 Hard problems across platforms (**384** so far)
+- [ ] Upload 500 LeetCode solutions (**285** so far)
+- [ ] Solve 500 Hard problems across platforms (**385** so far)
 - [ ] Every platform folder at 100+ solutions (lowest: **GeeksforGeeks** with 78)
 - [ ] Practise on 9+ platforms by adding a HackerRank folder (**8** now)
 - [ ] Solve a Codeforces problem rated 3000+ (hardest so far: **2800**)
@@ -229,7 +229,7 @@ pie showData title Difficulty distribution (all platforms)
 
 *Consistency over intensity — one problem at a time.* 🚀
 
-<sub>Last auto-updated: 29 Nov 2026 by <code>scripts/update_readme.py</code></sub>
+<sub>Last auto-updated: 30 Nov 2026 by <code>scripts/update_readme.py</code></sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8957e5,50:1f6feb,100:0d1117&height=100&section=footer" width="100%"/>
 
