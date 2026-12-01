@@ -2,15 +2,15 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:8957e5&height=220&section=header&text=Daily%20Coding%20Log&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=One%20problem%20at%20a%20time.%20Every%20single%20day.&descAlignY=58&descSize=18" width="100%"/>
 
-<a href="https://github.com/BuildbyArindam"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=1%2C855+solutions+committed+and+counting;8+platforms+%7C+Python+%7C+JavaScript+%7C+Java+%7C+SQL;Consistency+over+intensity+%F0%9F%9A%80"/></a>
+<a href="https://github.com/BuildbyArindam"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=1%2C856+solutions+committed+and+counting;8+platforms+%7C+Python+%7C+JavaScript+%7C+Java+%7C+SQL;Consistency+over+intensity+%F0%9F%9A%80"/></a>
 
-![Solutions](https://img.shields.io/badge/Solutions%20Uploaded-1855-1f6feb?style=for-the-badge&logo=github&logoColor=white)
+![Solutions](https://img.shields.io/badge/Solutions%20Uploaded-1856-1f6feb?style=for-the-badge&logo=github&logoColor=white)
 ![Platforms](https://img.shields.io/badge/Platforms-8-8957e5?style=for-the-badge)
-![Streak](https://img.shields.io/badge/Current%20Streak-26%20days-f78166?style=for-the-badge)
-![Active](https://img.shields.io/badge/Active%20Days-107-3fb950?style=for-the-badge)
-![Hard](https://img.shields.io/badge/Hard%20Solved-404-f85149?style=for-the-badge)
+![Streak](https://img.shields.io/badge/Current%20Streak-27%20days-f78166?style=for-the-badge)
+![Active](https://img.shields.io/badge/Active%20Days-108-3fb950?style=for-the-badge)
+![Hard](https://img.shields.io/badge/Hard%20Solved-405-f85149?style=for-the-badge)
 
-<img src="https://img.shields.io/badge/Python-1542-3776AB?style=for-the-badge&logo=python&logoColor=white" height="40"/>
+<img src="https://img.shields.io/badge/Python-1543-3776AB?style=for-the-badge&logo=python&logoColor=white" height="40"/>
 <img src="https://img.shields.io/badge/C++-169-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" height="40"/>
 <img src="https://img.shields.io/badge/JavaScript-73-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" height="40"/>
 <img src="https://img.shields.io/badge/Java-32-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" height="40"/>
@@ -24,9 +24,9 @@
 
 | 🧮 Solutions in repo | 🟢 Easy | 🟡 Medium | 🔴 Hard | 📅 Active days | 🔥 Longest streak |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| **1,855** | **747** | **648** | **404** | **107** | **81 days** |
+| **1,856** | **747** | **648** | **405** | **108** | **81 days** |
 
-> 📆 Logging window: **15 Aug 2026 → 30 Nov 2026** &nbsp;•&nbsp; Every file has a header with problem link, date, difficulty, topics, approach and complexity.
+> 📆 Logging window: **15 Aug 2026 → 01 Dec 2026** &nbsp;•&nbsp; Every file has a header with problem link, date, difficulty, topics, approach and complexity.
 
 ---
 
@@ -57,7 +57,7 @@
 | 🔵 Codeforces | **0** days | **9** days | 25 | 11 Sep 2026 |
 | 🟤 CodeChef | **0** days | **35** days | 71 | 28 Oct 2026 |
 | 🟣 HackerEarth | **0** days | **40** days | 78 | 24 Nov 2026 |
-| 🟡 Unstop | **3** days | **37** days | 94 | 29 Nov 2026 |
+| 🟡 Unstop | **1** day | **37** days | 95 | 01 Dec 2026 |
 | 🧡 Coding Ninjas (Code360) | **0** days | **7** days | 25 | 03 Oct 2026 |
 | ⚪ freeCodeCamp | **0** days | **14** days | 20 | 19 Sep 2026 |
 
@@ -79,7 +79,7 @@ Daily-Coding-Log/
     ├── Code360/         # 193 solutions
     ├── FreeCodeCamp/    # 184 solutions
     ├── Codeforces/      # 108 solutions
-    ├── Unstop/          # 96 solutions
+    ├── Unstop/          # 97 solutions
     └── GeeksforGeeks/   # 78 solutions
 ```
 
@@ -97,9 +97,9 @@ Daily-Coding-Log/
 | [Code360](https://www.naukri.com/code360/profile/fd676eb2-50b1-413c-aeea-3e8ea44e0a46) | **193** | `█░░░░░░░░░░░` 10% | 111 | 89 | 70 | 34 | 0 |
 | [FreeCodeCamp](https://www.freecodecamp.org/fccdee8d2f5-58e1-4b09-9d09-2e7dafec471b) | **184** | `█░░░░░░░░░░░` 10% | 300 | 116 | 60 | 2 | 6 |
 | [Codeforces](https://codeforces.com/profile/mahapatraarindam4) | **108** | `█░░░░░░░░░░░` 6% | 217 | 19 | 50 | 35 | 4 |
-| [Unstop](https://unstop.com/u/arindmah7062) | **96** | `█░░░░░░░░░░░` 5% | 668 | 11 | 51 | 32 | 2 |
+| [Unstop](https://unstop.com/u/arindmah7062) | **97** | `█░░░░░░░░░░░` 5% | 668 | 11 | 51 | 33 | 2 |
 | [GeeksforGeeks](https://www.geeksforgeeks.org/user/subirouynn/) | **78** | `█░░░░░░░░░░░` 4% | 1,315 | 19 | 45 | 12 | 2 |
-| **Total** | **1,855** | | | **747** | **648** | **404** | **56** |
+| **Total** | **1,856** | | | **747** | **648** | **405** | **56** |
 
 _HackerRank (400 solved on the site) has no folder in this repo yet._
 
@@ -109,7 +109,7 @@ _HackerRank (400 solved on the site) has no folder in this repo yet._
 pie showData title Difficulty distribution (all platforms)
     "Easy" : 747
     "Medium" : 648
-    "Hard" : 404
+    "Hard" : 405
     "Unrated" : 56
 ```
 
@@ -130,14 +130,14 @@ pie showData title Difficulty distribution (all platforms)
 | Hashing & Maps | **285** | `████████████░░░░░░░░░░░░` |
 | Strings | **266** | `███████████░░░░░░░░░░░░░` |
 | Greedy | **243** | `██████████░░░░░░░░░░░░░░` |
-| Trees | **227** | `██████████░░░░░░░░░░░░░░` |
+| Trees | **228** | `██████████░░░░░░░░░░░░░░` |
+| Stacks, Queues & Heaps | **193** | `████████░░░░░░░░░░░░░░░░` |
 | Dynamic Programming | **193** | `████████░░░░░░░░░░░░░░░░` |
-| Stacks, Queues & Heaps | **192** | `████████░░░░░░░░░░░░░░░░` |
 | Graphs | **182** | `████████░░░░░░░░░░░░░░░░` |
 | Two Pointers & Sliding Window | **143** | `██████░░░░░░░░░░░░░░░░░░` |
 | Recursion & Backtracking | **101** | `████░░░░░░░░░░░░░░░░░░░░` |
 | Design / OOP / SQL | **96** | `████░░░░░░░░░░░░░░░░░░░░` |
-| Bit Manipulation | **93** | `████░░░░░░░░░░░░░░░░░░░░` |
+| Bit Manipulation | **94** | `████░░░░░░░░░░░░░░░░░░░░` |
 | Linked Lists | **27** | `█░░░░░░░░░░░░░░░░░░░░░░░` |
 
 ---
@@ -190,6 +190,7 @@ pie showData title Difficulty distribution (all platforms)
 
 | Date | Platform | Problem | Difficulty | Solution |
 |:--|:--|:--|:--:|:--:|
+| 2026-12-01 | Unstop | Salinity Breakthroughs Below the Buoy | 🔴 Hard | [Code](https://github.com/BuildbyArindam/Daily-Coding-Log/blob/main/DSA-Practice/Unstop/Salinity_Breakthroughs_Below_the_Buoy.py) |
 | 2026-11-30 | LeetCode | 336 Palindrome Pairs | 🔴 Hard | [Code](https://github.com/BuildbyArindam/Daily-Coding-Log/blob/main/DSA-Practice/LeetCode/Hard/336_Palindrome_Pairs.cpp) |
 | 2026-11-30 | LeetCode | 3343 Count Number of Balanced Permutations | 🔴 Hard | [Code](https://github.com/BuildbyArindam/Daily-Coding-Log/blob/main/DSA-Practice/LeetCode/Hard/3343_Count_Number_of_Balanced_Permutations.cpp) |
 | 2026-11-30 | LeetCode | 3337 Total Characters in String After Transformations II | 🔴 Hard | [Code](https://github.com/BuildbyArindam/Daily-Coding-Log/blob/main/DSA-Practice/LeetCode/Hard/3337_Total_Characters_in_String_After_Transformations_II.py) |
@@ -204,23 +205,22 @@ pie showData title Difficulty distribution (all platforms)
 | 2026-11-30 | LeetCode | 2071 Maximum Number of Tasks You Can Assign | 🔴 Hard | [Code](https://github.com/BuildbyArindam/Daily-Coding-Log/blob/main/DSA-Practice/LeetCode/Hard/2071_Maximum_Number_of_Tasks_You_Can_Assign.py) |
 | 2026-11-30 | LeetCode | 188 Best Time to Buy and Sell Stock IV | 🔴 Hard | [Code](https://github.com/BuildbyArindam/Daily-Coding-Log/blob/main/DSA-Practice/LeetCode/Hard/188_Best_Time_to_Buy_and_Sell_Stock_IV.py) |
 | 2026-11-30 | LeetCode | 1857 Largest Color Value in a Directed Graph | 🔴 Hard | [Code](https://github.com/BuildbyArindam/Daily-Coding-Log/blob/main/DSA-Practice/LeetCode/Hard/1857_Largest_Color_Value_in_a_Directed_Graph.cpp) |
-| 2026-11-30 | LeetCode | 1298 Maximum Candies You Can Get from Boxes | 🔴 Hard | [Code](https://github.com/BuildbyArindam/Daily-Coding-Log/blob/main/DSA-Practice/LeetCode/Hard/1298_Maximum_Candies_You_Can_Get_from_Boxes.py) |
 
 ---
 
 ## 🎯 Goals
 
 - [x] Reach 1,000 solutions in this repo
-- [ ] Reach 2,000 solutions in this repo (**1,855** so far)
+- [ ] Reach 2,000 solutions in this repo (**1,856** so far)
 - [ ] Reach 3,000 solutions in this repo
 - [ ] Upload 500 LeetCode solutions (**304** so far)
-- [ ] Solve 500 Hard problems across platforms (**404** so far)
+- [ ] Solve 500 Hard problems across platforms (**405** so far)
 - [ ] Every platform folder at 100+ solutions (lowest: **GeeksforGeeks** with 78)
 - [ ] Practise on 9+ platforms by adding a HackerRank folder (**8** now)
 - [ ] Solve a Codeforces problem rated 3000+ (hardest so far: **2800**)
-- [ ] Keep a 30-day streak (current: **26** days)
+- [ ] Keep a 30-day streak (current: **27** days)
 - [ ] Keep a 100-day streak
-- [ ] Be active on 200 different days (**107** so far)
+- [ ] Be active on 200 different days (**108** so far)
 - [ ] Take part in at least one live contest every week (LeetCode / Codeforces / CodeChef)
 
 ---
@@ -229,7 +229,7 @@ pie showData title Difficulty distribution (all platforms)
 
 *Consistency over intensity — one problem at a time.* 🚀
 
-<sub>Last auto-updated: 30 Nov 2026 by <code>scripts/update_readme.py</code></sub>
+<sub>Last auto-updated: 01 Dec 2026 by <code>scripts/update_readme.py</code></sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8957e5,50:1f6feb,100:0d1117&height=100&section=footer" width="100%"/>
 
