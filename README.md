@@ -2,15 +2,15 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:8957e5&height=220&section=header&text=Daily%20Coding%20Log&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=One%20problem%20at%20a%20time.%20Every%20single%20day.&descAlignY=58&descSize=18" width="100%"/>
 
-<a href="https://github.com/BuildbyArindam"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=1%2C923+solutions+committed+and+counting;8+platforms+%7C+Python+%7C+JavaScript+%7C+Java+%7C+SQL;Consistency+over+intensity+%F0%9F%9A%80"/></a>
+<a href="https://github.com/BuildbyArindam"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=1%2C924+solutions+committed+and+counting;8+platforms+%7C+Python+%7C+JavaScript+%7C+Java+%7C+SQL;Consistency+over+intensity+%F0%9F%9A%80"/></a>
 
-![Solutions](https://img.shields.io/badge/Solutions%20Uploaded-1923-1f6feb?style=for-the-badge&logo=github&logoColor=white)
+![Solutions](https://img.shields.io/badge/Solutions%20Uploaded-1924-1f6feb?style=for-the-badge&logo=github&logoColor=white)
 ![Platforms](https://img.shields.io/badge/Platforms-8-8957e5?style=for-the-badge)
-![Streak](https://img.shields.io/badge/Current%20Streak-32%20days-f78166?style=for-the-badge)
-![Active](https://img.shields.io/badge/Active%20Days-113-3fb950?style=for-the-badge)
+![Streak](https://img.shields.io/badge/Current%20Streak-33%20days-f78166?style=for-the-badge)
+![Active](https://img.shields.io/badge/Active%20Days-114-3fb950?style=for-the-badge)
 ![Hard](https://img.shields.io/badge/Hard%20Solved-470-f85149?style=for-the-badge)
 
-<img src="https://img.shields.io/badge/Python-1571-3776AB?style=for-the-badge&logo=python&logoColor=white" height="40"/>
+<img src="https://img.shields.io/badge/Python-1572-3776AB?style=for-the-badge&logo=python&logoColor=white" height="40"/>
 <img src="https://img.shields.io/badge/C++-208-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" height="40"/>
 <img src="https://img.shields.io/badge/JavaScript-73-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" height="40"/>
 <img src="https://img.shields.io/badge/Java-32-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" height="40"/>
@@ -24,9 +24,9 @@
 
 | 🧮 Solutions in repo | 🟢 Easy | 🟡 Medium | 🔴 Hard | 📅 Active days | 🔥 Longest streak |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| **1,923** | **748** | **649** | **470** | **113** | **81 days** |
+| **1,924** | **749** | **649** | **470** | **114** | **81 days** |
 
-> 📆 Logging window: **15 Aug 2026 → 06 Dec 2026** &nbsp;•&nbsp; Every file has a header with problem link, date, difficulty, topics, approach and complexity.
+> 📆 Logging window: **15 Aug 2026 → 07 Dec 2026** &nbsp;•&nbsp; Every file has a header with problem link, date, difficulty, topics, approach and complexity.
 
 ---
 
@@ -57,7 +57,7 @@
 | 🔵 Codeforces | **0** days | **9** days | 25 | 11 Sep 2026 |
 | 🟤 CodeChef | **0** days | **35** days | 71 | 28 Oct 2026 |
 | 🟣 HackerEarth | **0** days | **40** days | 78 | 24 Nov 2026 |
-| 🟡 Unstop | **3** days | **37** days | 98 | 06 Dec 2026 |
+| 🟡 Unstop | **4** days | **37** days | 99 | 07 Dec 2026 |
 | 🧡 Coding Ninjas (Code360) | **0** days | **7** days | 25 | 03 Oct 2026 |
 | ⚪ freeCodeCamp | **0** days | **14** days | 20 | 19 Sep 2026 |
 
@@ -79,7 +79,7 @@ Daily-Coding-Log/
     ├── Code360/         # 193 solutions
     ├── FreeCodeCamp/    # 184 solutions
     ├── Codeforces/      # 108 solutions
-    ├── Unstop/          # 100 solutions
+    ├── Unstop/          # 101 solutions
     └── GeeksforGeeks/   # 78 solutions
 ```
 
@@ -97,9 +97,9 @@ Daily-Coding-Log/
 | [Code360](https://www.naukri.com/code360/profile/fd676eb2-50b1-413c-aeea-3e8ea44e0a46) | **193** | `█░░░░░░░░░░░` 10% | 111 | 89 | 70 | 34 | 0 |
 | [FreeCodeCamp](https://www.freecodecamp.org/fccdee8d2f5-58e1-4b09-9d09-2e7dafec471b) | **184** | `█░░░░░░░░░░░` 10% | 300 | 116 | 60 | 2 | 6 |
 | [Codeforces](https://codeforces.com/profile/mahapatraarindam4) | **108** | `█░░░░░░░░░░░` 6% | 217 | 19 | 50 | 35 | 4 |
-| [Unstop](https://unstop.com/u/arindmah7062) | **100** | `█░░░░░░░░░░░` 5% | 668 | 12 | 52 | 34 | 2 |
+| [Unstop](https://unstop.com/u/arindmah7062) | **101** | `█░░░░░░░░░░░` 5% | 668 | 13 | 52 | 34 | 2 |
 | [GeeksforGeeks](https://www.geeksforgeeks.org/user/subirouynn/) | **78** | `░░░░░░░░░░░░` 4% | 1,315 | 19 | 45 | 12 | 2 |
-| **Total** | **1,923** | | | **748** | **649** | **470** | **56** |
+| **Total** | **1,924** | | | **749** | **649** | **470** | **56** |
 
 _HackerRank (400 solved on the site) has no folder in this repo yet._
 
@@ -107,7 +107,7 @@ _HackerRank (400 solved on the site) has no folder in this repo yet._
 
 ```mermaid
 pie showData title Difficulty distribution (all platforms)
-    "Easy" : 748
+    "Easy" : 749
     "Medium" : 649
     "Hard" : 470
     "Unrated" : 56
@@ -123,18 +123,18 @@ pie showData title Difficulty distribution (all platforms)
 
 | Topic | Solutions | Distribution |
 |:--|--:|:--|
-| Implementation & Simulation | **561** | `████████████████████████` |
+| Implementation & Simulation | **562** | `████████████████████████` |
 | Arrays & Prefix Sums | **558** | `████████████████████████` |
 | Math & Number Theory | **463** | `████████████████████░░░░` |
 | Sorting & Searching | **407** | `█████████████████░░░░░░░` |
-| Hashing & Maps | **302** | `█████████████░░░░░░░░░░░` |
+| Hashing & Maps | **303** | `█████████████░░░░░░░░░░░` |
 | Strings | **276** | `████████████░░░░░░░░░░░░` |
 | Trees | **248** | `███████████░░░░░░░░░░░░░` |
 | Greedy | **247** | `███████████░░░░░░░░░░░░░` |
 | Dynamic Programming | **214** | `█████████░░░░░░░░░░░░░░░` |
-| Stacks, Queues & Heaps | **203** | `█████████░░░░░░░░░░░░░░░` |
+| Stacks, Queues & Heaps | **204** | `█████████░░░░░░░░░░░░░░░` |
 | Graphs | **193** | `████████░░░░░░░░░░░░░░░░` |
-| Two Pointers & Sliding Window | **152** | `███████░░░░░░░░░░░░░░░░░` |
+| Two Pointers & Sliding Window | **152** | `██████░░░░░░░░░░░░░░░░░░` |
 | Bit Manipulation | **108** | `█████░░░░░░░░░░░░░░░░░░░` |
 | Recursion & Backtracking | **105** | `████░░░░░░░░░░░░░░░░░░░░` |
 | Design / OOP / SQL | **97** | `████░░░░░░░░░░░░░░░░░░░░` |
@@ -190,6 +190,7 @@ pie showData title Difficulty distribution (all platforms)
 
 | Date | Platform | Problem | Difficulty | Solution |
 |:--|:--|:--|:--:|:--:|
+| 2026-12-07 | Unstop | Last Drops Over Harbour Field | 🟢 Easy | [Code](https://github.com/BuildbyArindam/Daily-Coding-Log/blob/main/DSA-Practice/Unstop/Last_Drops_Over_Harbour_Field.py) |
 | 2026-12-06 | Unstop | Echoes Along the Docking Spine | 🔴 Hard | [Code](https://github.com/BuildbyArindam/Daily-Coding-Log/blob/main/DSA-Practice/Unstop/Echoes_Along_the_Docking_Spine.py) |
 | 2026-12-05 | Unstop | Meera’s Creek Camera Log | 🟢 Easy | [Code](https://github.com/BuildbyArindam/Daily-Coding-Log/blob/main/DSA-Practice/Unstop/Meera%E2%80%99s_Creek_Camera_Log.py) |
 | 2026-12-04 | Unstop | Expiry Ledger at Harbourview | 🟡 Medium | [Code](https://github.com/BuildbyArindam/Daily-Coding-Log/blob/main/DSA-Practice/Unstop/Expiry_Ledger_at_Harbourview.py) |
@@ -204,23 +205,22 @@ pie showData title Difficulty distribution (all platforms)
 | 2026-12-03 | LeetCode | 3197 Find the Minimum Area to Cover All Ones II | 🔴 Hard | [Code](https://github.com/BuildbyArindam/Daily-Coding-Log/blob/main/DSA-Practice/LeetCode/Hard/3197_Find_the_Minimum_Area_to_Cover_All_Ones_II.py) |
 | 2026-12-03 | LeetCode | 3027 Find the Number of Ways to Place People II | 🔴 Hard | [Code](https://github.com/BuildbyArindam/Daily-Coding-Log/blob/main/DSA-Practice/LeetCode/Hard/3027_Find_the_Number_of_Ways_to_Place_People_II.cpp) |
 | 2026-12-03 | LeetCode | 3003 Maximize the Number of Partitions After Operations | 🔴 Hard | [Code](https://github.com/BuildbyArindam/Daily-Coding-Log/blob/main/DSA-Practice/LeetCode/Hard/3003_Maximize_the_Number_of_Partitions_After_Operations.py) |
-| 2026-12-03 | LeetCode | 2954 Count the Number of Infection Sequences | 🔴 Hard | [Code](https://github.com/BuildbyArindam/Daily-Coding-Log/blob/main/DSA-Practice/LeetCode/Hard/2954_Count_the_Number_of_Infection_Sequences.cpp) |
 
 ---
 
 ## 🎯 Goals
 
 - [x] Reach 1,000 solutions in this repo
-- [ ] Reach 2,000 solutions in this repo (**1,923** so far)
+- [ ] Reach 2,000 solutions in this repo (**1,924** so far)
 - [ ] Reach 3,000 solutions in this repo
 - [ ] Upload 500 LeetCode solutions (**368** so far)
 - [ ] Solve 500 Hard problems across platforms (**470** so far)
 - [ ] Every platform folder at 100+ solutions (lowest: **GeeksforGeeks** with 78)
 - [ ] Practise on 9+ platforms by adding a HackerRank folder (**8** now)
 - [ ] Solve a Codeforces problem rated 3000+ (hardest so far: **2800**)
-- [x] Keep a 30-day streak (current: **32** days)
+- [x] Keep a 30-day streak (current: **33** days)
 - [ ] Keep a 100-day streak
-- [ ] Be active on 200 different days (**113** so far)
+- [ ] Be active on 200 different days (**114** so far)
 - [ ] Take part in at least one live contest every week (LeetCode / Codeforces / CodeChef)
 
 ---
@@ -229,7 +229,7 @@ pie showData title Difficulty distribution (all platforms)
 
 *Consistency over intensity — one problem at a time.* 🚀
 
-<sub>Last auto-updated: 06 Dec 2026 by <code>scripts/update_readme.py</code></sub>
+<sub>Last auto-updated: 07 Dec 2026 by <code>scripts/update_readme.py</code></sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8957e5,50:1f6feb,100:0d1117&height=100&section=footer" width="100%"/>
 
