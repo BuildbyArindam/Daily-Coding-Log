@@ -2,16 +2,16 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:8957e5&height=220&section=header&text=Daily%20Coding%20Log&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=One%20problem%20at%20a%20time.%20Every%20single%20day.&descAlignY=58&descSize=18" width="100%"/>
 
-<a href="https://github.com/BuildbyArindam"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=1%2C949+solutions+committed+and+counting;8+platforms+%7C+Python+%7C+JavaScript+%7C+Java+%7C+SQL;Consistency+over+intensity+%F0%9F%9A%80"/></a>
+<a href="https://github.com/BuildbyArindam"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=1%2C950+solutions+committed+and+counting;8+platforms+%7C+Python+%7C+JavaScript+%7C+Java+%7C+SQL;Consistency+over+intensity+%F0%9F%9A%80"/></a>
 
-![Solutions](https://img.shields.io/badge/Solutions%20Uploaded-1949-1f6feb?style=for-the-badge&logo=github&logoColor=white)
+![Solutions](https://img.shields.io/badge/Solutions%20Uploaded-1950-1f6feb?style=for-the-badge&logo=github&logoColor=white)
 ![Platforms](https://img.shields.io/badge/Platforms-8-8957e5?style=for-the-badge)
 ![Streak](https://img.shields.io/badge/Current%20Streak-46%20days-f78166?style=for-the-badge)
 ![Active](https://img.shields.io/badge/Active%20Days-127-3fb950?style=for-the-badge)
-![Hard](https://img.shields.io/badge/Hard%20Solved-486-f85149?style=for-the-badge)
+![Hard](https://img.shields.io/badge/Hard%20Solved-487-f85149?style=for-the-badge)
 
 <img src="https://img.shields.io/badge/Python-1589-3776AB?style=for-the-badge&logo=python&logoColor=white" height="40"/>
-<img src="https://img.shields.io/badge/C++-216-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" height="40"/>
+<img src="https://img.shields.io/badge/C++-217-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" height="40"/>
 <img src="https://img.shields.io/badge/JavaScript-73-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" height="40"/>
 <img src="https://img.shields.io/badge/Java-32-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" height="40"/>
 <img src="https://img.shields.io/badge/SQL-39-4479A1?style=for-the-badge&logo=mysql&logoColor=white" height="40"/>
@@ -24,7 +24,7 @@
 
 | 🧮 Solutions in repo | 🟢 Easy | 🟡 Medium | 🔴 Hard | 📅 Active days | 🔥 Longest streak |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| **1,949** | **754** | **653** | **486** | **127** | **81 days** |
+| **1,950** | **754** | **653** | **487** | **127** | **81 days** |
 
 > 📆 Logging window: **15 Aug 2026 → 20 Dec 2026** &nbsp;•&nbsp; Every file has a header with problem link, date, difficulty, topics, approach and complexity.
 
@@ -74,7 +74,7 @@
 Daily-Coding-Log/
 └── DSA-Practice/
     ├── CodeChef/        # 520 solutions
-    ├── LeetCode/        # 381 solutions
+    ├── LeetCode/        # 382 solutions
     ├── HackerEarth/     # 372 solutions
     ├── Code360/         # 193 solutions
     ├── FreeCodeCamp/    # 184 solutions
@@ -92,14 +92,14 @@ Daily-Coding-Log/
 | Platform | In repo | Share | Platform total | 🟢 Easy | 🟡 Medium | 🔴 Hard | ⚪ Unrated |
 |:--|--:|:--|--:|--:|--:|--:|--:|
 | [CodeChef](https://www.codechef.com/users/amahapatra2004) | **520** | `███░░░░░░░░░` 27% | 142 | 194 | 160 | 137 | 29 |
-| [LeetCode](https://leetcode.com/u/0Arindam0_/) | **381** | `██░░░░░░░░░░` 20% | 1,599 | 76 | 91 | 214 | 0 |
+| [LeetCode](https://leetcode.com/u/0Arindam0_/) | **382** | `██░░░░░░░░░░` 20% | 1,599 | 76 | 91 | 215 | 0 |
 | [HackerEarth](https://www.hackerearth.com/@mahapatraarindam4/) | **372** | `██░░░░░░░░░░` 19% | 154 | 223 | 121 | 15 | 13 |
 | [Code360](https://www.naukri.com/code360/profile/fd676eb2-50b1-413c-aeea-3e8ea44e0a46) | **193** | `█░░░░░░░░░░░` 10% | 111 | 89 | 70 | 34 | 0 |
 | [FreeCodeCamp](https://www.freecodecamp.org/fccdee8d2f5-58e1-4b09-9d09-2e7dafec471b) | **184** | `█░░░░░░░░░░░` 9% | 300 | 116 | 60 | 2 | 6 |
 | [Unstop](https://unstop.com/u/arindmah7062) | **113** | `█░░░░░░░░░░░` 6% | 668 | 18 | 56 | 37 | 2 |
 | [Codeforces](https://codeforces.com/profile/mahapatraarindam4) | **108** | `█░░░░░░░░░░░` 6% | 217 | 19 | 50 | 35 | 4 |
 | [GeeksforGeeks](https://www.geeksforgeeks.org/user/subirouynn/) | **78** | `░░░░░░░░░░░░` 4% | 1,315 | 19 | 45 | 12 | 2 |
-| **Total** | **1,949** | | | **754** | **653** | **486** | **56** |
+| **Total** | **1,950** | | | **754** | **653** | **487** | **56** |
 
 _HackerRank (400 solved on the site) has no folder in this repo yet._
 
@@ -109,7 +109,7 @@ _HackerRank (400 solved on the site) has no folder in this repo yet._
 pie showData title Difficulty distribution (all platforms)
     "Easy" : 754
     "Medium" : 653
-    "Hard" : 486
+    "Hard" : 487
     "Unrated" : 56
 ```
 
@@ -123,14 +123,14 @@ pie showData title Difficulty distribution (all platforms)
 
 | Topic | Solutions | Distribution |
 |:--|--:|:--|
-| Arrays & Prefix Sums | **574** | `████████████████████████` |
+| Arrays & Prefix Sums | **575** | `████████████████████████` |
 | Implementation & Simulation | **564** | `████████████████████████` |
 | Math & Number Theory | **464** | `███████████████████░░░░░` |
-| Sorting & Searching | **413** | `█████████████████░░░░░░░` |
+| Sorting & Searching | **414** | `█████████████████░░░░░░░` |
 | Hashing & Maps | **309** | `█████████████░░░░░░░░░░░` |
 | Strings | **277** | `████████████░░░░░░░░░░░░` |
 | Trees | **257** | `███████████░░░░░░░░░░░░░` |
-| Greedy | **251** | `██████████░░░░░░░░░░░░░░` |
+| Greedy | **252** | `███████████░░░░░░░░░░░░░` |
 | Stacks, Queues & Heaps | **218** | `█████████░░░░░░░░░░░░░░░` |
 | Dynamic Programming | **218** | `█████████░░░░░░░░░░░░░░░` |
 | Graphs | **195** | `████████░░░░░░░░░░░░░░░░` |
@@ -199,22 +199,22 @@ pie showData title Difficulty distribution (all platforms)
 | 2026-12-20 | LeetCode | 2493 Divide Nodes Into the Maximum Number of Groups | 🔴 Hard | [Code](https://github.com/BuildbyArindam/Daily-Coding-Log/blob/main/DSA-Practice/LeetCode/Hard/2493_Divide_Nodes_Into_the_Maximum_Number_of_Groups.cpp) |
 | 2026-12-20 | LeetCode | 2478 Number of Beautiful Partitions | 🔴 Hard | [Code](https://github.com/BuildbyArindam/Daily-Coding-Log/blob/main/DSA-Practice/LeetCode/Hard/2478_Number_of_Beautiful_Partitions.cpp) |
 | 2026-12-20 | LeetCode | 2435 Paths in Matrix Whose Sum Is Divisible by K | 🔴 Hard | [Code](https://github.com/BuildbyArindam/Daily-Coding-Log/blob/main/DSA-Practice/LeetCode/Hard/2435_Paths_in_Matrix_Whose_Sum_Is_Divisible_by_K.py) |
+| 2026-12-20 | LeetCode | 2141 Maximum Running Time of N Computers | 🔴 Hard | [Code](https://github.com/BuildbyArindam/Daily-Coding-Log/blob/main/DSA-Practice/LeetCode/Hard/2141_Maximum_Running_Time_of_N_Computers.cpp) |
 | 2026-12-20 | LeetCode | 1611 Minimum One Bit Operations to Make Integers Zero | 🔴 Hard | [Code](https://github.com/BuildbyArindam/Daily-Coding-Log/blob/main/DSA-Practice/LeetCode/Hard/1611_Minimum_One_Bit_Operations_to_Make_Integers_Zero.cpp) |
 | 2026-12-20 | LeetCode | 1526 Minimum Number of Increments on Subarrays to Form a Target Array | 🔴 Hard | [Code](https://github.com/BuildbyArindam/Daily-Coding-Log/blob/main/DSA-Practice/LeetCode/Hard/1526_Minimum_Number_of_Increments_on_Subarrays_to_Form_a_Target_Array.py) |
 | 2026-12-20 | LeetCode | 1354 Construct Target Array With Multiple Sums | 🔴 Hard | [Code](https://github.com/BuildbyArindam/Daily-Coding-Log/blob/main/DSA-Practice/LeetCode/Hard/1354_Construct_Target_Array_With_Multiple_Sums.py) |
 | 2026-12-19 | Unstop | The Calm Window at Sunrise Junction | 🟢 Easy | [Code](https://github.com/BuildbyArindam/Daily-Coding-Log/blob/main/DSA-Practice/Unstop/The_Calm_Window_at_Sunrise_Junction.py) |
 | 2026-12-18 | Unstop | Eclipsed Readings at the Storm Observatory | 🟡 Medium | [Code](https://github.com/BuildbyArindam/Daily-Coding-Log/blob/main/DSA-Practice/Unstop/Eclipsed_Readings_at_the_Storm_Observatory.py) |
-| 2026-12-17 | Unstop | The Glass Atrium Highlight Screen | 🟢 Easy | [Code](https://github.com/BuildbyArindam/Daily-Coding-Log/blob/main/DSA-Practice/Unstop/The_Glass_Atrium_Highlight_Screen.py) |
 
 ---
 
 ## 🎯 Goals
 
 - [x] Reach 1,000 solutions in this repo
-- [ ] Reach 2,000 solutions in this repo (**1,949** so far)
+- [ ] Reach 2,000 solutions in this repo (**1,950** so far)
 - [ ] Reach 3,000 solutions in this repo
-- [ ] Upload 500 LeetCode solutions (**381** so far)
-- [ ] Solve 500 Hard problems across platforms (**486** so far)
+- [ ] Upload 500 LeetCode solutions (**382** so far)
+- [ ] Solve 500 Hard problems across platforms (**487** so far)
 - [ ] Every platform folder at 100+ solutions (lowest: **GeeksforGeeks** with 78)
 - [ ] Practise on 9+ platforms by adding a HackerRank folder (**8** now)
 - [ ] Solve a Codeforces problem rated 3000+ (hardest so far: **2800**)
