@@ -2,15 +2,15 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:8957e5&height=220&section=header&text=Daily%20Coding%20Log&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=One%20problem%20at%20a%20time.%20Every%20single%20day.&descAlignY=58&descSize=18" width="100%"/>
 
-<a href="https://github.com/BuildbyArindam"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=2%2C053+solutions+committed+and+counting;8+platforms+%7C+Python+%7C+JavaScript+%7C+Java+%7C+SQL;Consistency+over+intensity+%F0%9F%9A%80"/></a>
+<a href="https://github.com/BuildbyArindam"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=2%2C054+solutions+committed+and+counting;8+platforms+%7C+Python+%7C+JavaScript+%7C+Java+%7C+SQL;Consistency+over+intensity+%F0%9F%9A%80"/></a>
 
-![Solutions](https://img.shields.io/badge/Solutions%20Uploaded-2053-1f6feb?style=for-the-badge&logo=github&logoColor=white)
+![Solutions](https://img.shields.io/badge/Solutions%20Uploaded-2054-1f6feb?style=for-the-badge&logo=github&logoColor=white)
 ![Platforms](https://img.shields.io/badge/Platforms-8-8957e5?style=for-the-badge)
 ![Streak](https://img.shields.io/badge/Current%20Streak-2%20days-f78166?style=for-the-badge)
 ![Active](https://img.shields.io/badge/Active%20Days-134-3fb950?style=for-the-badge)
-![Hard](https://img.shields.io/badge/Hard%20Solved-588-f85149?style=for-the-badge)
+![Hard](https://img.shields.io/badge/Hard%20Solved-589-f85149?style=for-the-badge)
 
-<img src="https://img.shields.io/badge/Python-1653-3776AB?style=for-the-badge&logo=python&logoColor=white" height="40"/>
+<img src="https://img.shields.io/badge/Python-1654-3776AB?style=for-the-badge&logo=python&logoColor=white" height="40"/>
 <img src="https://img.shields.io/badge/C++-254-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" height="40"/>
 <img src="https://img.shields.io/badge/JavaScript-73-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" height="40"/>
 <img src="https://img.shields.io/badge/Java-32-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" height="40"/>
@@ -24,7 +24,7 @@
 
 | 🧮 Solutions in repo | 🟢 Easy | 🟡 Medium | 🔴 Hard | 📅 Active days | 🔥 Longest streak |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| **2,053** | **754** | **655** | **588** | **134** | **81 days** |
+| **2,054** | **754** | **655** | **589** | **134** | **81 days** |
 
 > 📆 Logging window: **15 Aug 2026 → 28 Dec 2026** &nbsp;•&nbsp; Every file has a header with problem link, date, difficulty, topics, approach and complexity.
 
@@ -74,7 +74,7 @@
 Daily-Coding-Log/
 └── DSA-Practice/
     ├── CodeChef/        # 520 solutions
-    ├── LeetCode/        # 480 solutions
+    ├── LeetCode/        # 481 solutions
     ├── HackerEarth/     # 372 solutions
     ├── Code360/         # 193 solutions
     ├── FreeCodeCamp/    # 184 solutions
@@ -92,14 +92,14 @@ Daily-Coding-Log/
 | Platform | In repo | Share | Platform total | 🟢 Easy | 🟡 Medium | 🔴 Hard | ⚪ Unrated |
 |:--|--:|:--|--:|--:|--:|--:|--:|
 | [CodeChef](https://www.codechef.com/users/amahapatra2004) | **520** | `███░░░░░░░░░` 25% | 142 | 194 | 160 | 137 | 29 |
-| [LeetCode](https://leetcode.com/u/0Arindam0_/) | **480** | `███░░░░░░░░░` 23% | 1,599 | 76 | 91 | 313 | 0 |
+| [LeetCode](https://leetcode.com/u/0Arindam0_/) | **481** | `███░░░░░░░░░` 23% | 1,599 | 76 | 91 | 314 | 0 |
 | [HackerEarth](https://www.hackerearth.com/@mahapatraarindam4/) | **372** | `██░░░░░░░░░░` 18% | 154 | 223 | 121 | 15 | 13 |
 | [Code360](https://www.naukri.com/code360/profile/fd676eb2-50b1-413c-aeea-3e8ea44e0a46) | **193** | `█░░░░░░░░░░░` 9% | 111 | 89 | 70 | 34 | 0 |
 | [FreeCodeCamp](https://www.freecodecamp.org/fccdee8d2f5-58e1-4b09-9d09-2e7dafec471b) | **184** | `█░░░░░░░░░░░` 9% | 300 | 116 | 60 | 2 | 6 |
 | [Unstop](https://unstop.com/u/arindmah7062) | **118** | `█░░░░░░░░░░░` 6% | 668 | 18 | 58 | 40 | 2 |
 | [Codeforces](https://codeforces.com/profile/mahapatraarindam4) | **108** | `█░░░░░░░░░░░` 5% | 217 | 19 | 50 | 35 | 4 |
 | [GeeksforGeeks](https://www.geeksforgeeks.org/user/subirouynn/) | **78** | `░░░░░░░░░░░░` 4% | 1,315 | 19 | 45 | 12 | 2 |
-| **Total** | **2,053** | | | **754** | **655** | **588** | **56** |
+| **Total** | **2,054** | | | **754** | **655** | **589** | **56** |
 
 _HackerRank (400 solved on the site) has no folder in this repo yet._
 
@@ -109,7 +109,7 @@ _HackerRank (400 solved on the site) has no folder in this repo yet._
 pie showData title Difficulty distribution (all platforms)
     "Easy" : 754
     "Medium" : 655
-    "Hard" : 588
+    "Hard" : 589
     "Unrated" : 56
 ```
 
@@ -123,19 +123,19 @@ pie showData title Difficulty distribution (all platforms)
 
 | Topic | Solutions | Distribution |
 |:--|--:|:--|
-| Arrays & Prefix Sums | **640** | `████████████████████████` |
+| Arrays & Prefix Sums | **641** | `████████████████████████` |
 | Implementation & Simulation | **570** | `█████████████████████░░░` |
 | Math & Number Theory | **481** | `██████████████████░░░░░░` |
-| Sorting & Searching | **448** | `█████████████████░░░░░░░` |
+| Sorting & Searching | **449** | `█████████████████░░░░░░░` |
 | Hashing & Maps | **332** | `████████████░░░░░░░░░░░░` |
 | Strings | **292** | `███████████░░░░░░░░░░░░░` |
-| Trees | **281** | `███████████░░░░░░░░░░░░░` |
-| Greedy | **259** | `██████████░░░░░░░░░░░░░░` |
-| Dynamic Programming | **250** | `█████████░░░░░░░░░░░░░░░` |
+| Trees | **282** | `███████████░░░░░░░░░░░░░` |
+| Greedy | **260** | `██████████░░░░░░░░░░░░░░` |
+| Dynamic Programming | **251** | `█████████░░░░░░░░░░░░░░░` |
 | Stacks, Queues & Heaps | **236** | `█████████░░░░░░░░░░░░░░░` |
-| Graphs | **219** | `████████░░░░░░░░░░░░░░░░` |
-| Two Pointers & Sliding Window | **166** | `██████░░░░░░░░░░░░░░░░░░` |
-| Bit Manipulation | **114** | `████░░░░░░░░░░░░░░░░░░░░` |
+| Graphs | **220** | `████████░░░░░░░░░░░░░░░░` |
+| Two Pointers & Sliding Window | **167** | `██████░░░░░░░░░░░░░░░░░░` |
+| Bit Manipulation | **115** | `████░░░░░░░░░░░░░░░░░░░░` |
 | Recursion & Backtracking | **109** | `████░░░░░░░░░░░░░░░░░░░░` |
 | Design / OOP / SQL | **108** | `████░░░░░░░░░░░░░░░░░░░░` |
 | Linked Lists | **32** | `█░░░░░░░░░░░░░░░░░░░░░░░` |
@@ -194,6 +194,7 @@ pie showData title Difficulty distribution (all platforms)
 | 2026-12-28 | LeetCode | 3700 Number of ZigZag Arrays II | 🔴 Hard | [Code](https://github.com/BuildbyArindam/Daily-Coding-Log/blob/main/DSA-Practice/LeetCode/Hard/3700_Number_of_ZigZag_Arrays_II.py) |
 | 2026-12-28 | LeetCode | 3620 Network Recovery Pathways | 🔴 Hard | [Code](https://github.com/BuildbyArindam/Daily-Coding-Log/blob/main/DSA-Practice/LeetCode/Hard/3620_Network_Recovery_Pathways.py) |
 | 2026-12-28 | LeetCode | 3614 Process String with Special Operations II | 🔴 Hard | [Code](https://github.com/BuildbyArindam/Daily-Coding-Log/blob/main/DSA-Practice/LeetCode/Hard/3614_Process_String_with_Special_Operations_II.py) |
+| 2026-12-28 | LeetCode | 3534 Path Existence Queries in a Graph II | 🔴 Hard | [Code](https://github.com/BuildbyArindam/Daily-Coding-Log/blob/main/DSA-Practice/LeetCode/Hard/3534_Path_Existence_Queries_in_a_Graph_II.py) |
 | 2026-12-28 | LeetCode | 3093 Longest Common Suffix Queries | 🔴 Hard | [Code](https://github.com/BuildbyArindam/Daily-Coding-Log/blob/main/DSA-Practice/LeetCode/Hard/3093_Longest_Common_Suffix_Queries.py) |
 | 2026-12-28 | LeetCode | 2463 Minimum Total Distance Traveled | 🔴 Hard | [Code](https://github.com/BuildbyArindam/Daily-Coding-Log/blob/main/DSA-Practice/LeetCode/Hard/2463_Minimum_Total_Distance_Traveled.cpp) |
 | 2026-12-28 | LeetCode | 1840 Maximum Building Height | 🔴 Hard | [Code](https://github.com/BuildbyArindam/Daily-Coding-Log/blob/main/DSA-Practice/LeetCode/Hard/1840_Maximum_Building_Height.py) |
@@ -204,17 +205,16 @@ pie showData title Difficulty distribution (all platforms)
 | 2026-12-27 | LeetCode | 761 Special Binary String | 🔴 Hard | [Code](https://github.com/BuildbyArindam/Daily-Coding-Log/blob/main/DSA-Practice/LeetCode/Hard/761_Special_Binary_String.py) |
 | 2026-12-27 | LeetCode | 4 Median of Two Sorted Arrays | 🔴 Hard | [Code](https://github.com/BuildbyArindam/Daily-Coding-Log/blob/main/DSA-Practice/LeetCode/Hard/4_Median_of_Two_Sorted_Arrays.cpp) |
 | 2026-12-27 | LeetCode | 42 Trapping Rain Water | 🔴 Hard | [Code](https://github.com/BuildbyArindam/Daily-Coding-Log/blob/main/DSA-Practice/LeetCode/Hard/42_Trapping_Rain_Water.cpp) |
-| 2026-12-27 | LeetCode | 3721 Longest Balanced Subarray II | 🔴 Hard | [Code](https://github.com/BuildbyArindam/Daily-Coding-Log/blob/main/DSA-Practice/LeetCode/Hard/3721_Longest_Balanced_Subarray_II.py) |
 
 ---
 
 ## 🎯 Goals
 
 - [x] Reach 1,000 solutions in this repo
-- [x] Reach 2,000 solutions in this repo (**2,053** so far)
+- [x] Reach 2,000 solutions in this repo (**2,054** so far)
 - [ ] Reach 3,000 solutions in this repo
-- [ ] Upload 500 LeetCode solutions (**480** so far)
-- [x] Solve 500 Hard problems across platforms (**588** so far)
+- [ ] Upload 500 LeetCode solutions (**481** so far)
+- [x] Solve 500 Hard problems across platforms (**589** so far)
 - [ ] Every platform folder at 100+ solutions (lowest: **GeeksforGeeks** with 78)
 - [ ] Practise on 9+ platforms by adding a HackerRank folder (**8** now)
 - [ ] Solve a Codeforces problem rated 3000+ (hardest so far: **2800**)
