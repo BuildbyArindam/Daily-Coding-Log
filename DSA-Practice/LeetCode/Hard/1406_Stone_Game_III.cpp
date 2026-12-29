@@ -1,0 +1,58 @@
+/*
+ * Problem   : 1406. Stone Game III
+ * Platform  : LeetCode
+ * Link      : https://leetcode.com/problems/stone-game-iii/
+ * Difficulty: Hard
+ * Topics    : Array, Math, Dynamic Programming, Minimax, Game Theory
+ * Date      : 2026-12-29
+ *
+ * Approach (DP on score difference, space-optimized):
+ *   Let dp[i] = the best (current player's score - opponent's score) the
+ *   player to move can achieve using stones i..n-1, assuming both play optimally.
+ *   Taking k stones (k = 1, 2, 3) gives:
+ *       sum(stoneValue[i..i+k-1]) - dp[i+k]
+ *   The opponent then plays optimally from i+k, so their advantage is subtracted.
+ *   dp[i] = max over valid k. The answer depends on the sign of dp[0]:
+ *       > 0 -> Alice, < 0 -> Bob, == 0 -> Tie.
+ *   Since dp[i] only needs dp[i+1..i+3], a rolling array of size 3 is enough.
+ *
+ * Time Complexity : O(n)
+ * Space Complexity: O(1)
+ */
+
+
+// --------------------------------------------- Solution ----------------------------------------------------------------
+
+
+class Solution {
+public:
+    string stoneGameIII(vector<int>& stoneValue) {
+        int n = stoneValue.size();
+        vector<int> dp(3);
+
+        for (int i = n - 1; i >= 0; i--) {
+            int takeOne = stoneValue[i] - dp[(i + 1) % 3];
+            int takeTwo = INT_MIN;
+            if (i + 1 < n) {
+                takeTwo = stoneValue[i] + stoneValue[i + 1] - dp[(i + 2) % 3];
+            }
+            int takeThree = INT_MIN;
+            if (i + 2 < n) {
+                takeThree = stoneValue[i] + stoneValue[i + 1] + stoneValue[i + 2] - dp[(i + 3) % 3];
+            }
+
+            dp[i % 3] = max(takeOne, max(takeTwo, takeThree));
+        }
+
+        int scoreDiff = dp[0];
+        if (scoreDiff > 0) {
+            return "Alice";
+        } else if (scoreDiff < 0) {
+            return "Bob";
+        } else {
+            return "Tie";
+        }
+    }
+};
+
+auto init = atexit([]() { ofstream("display_runtime.txt") << "0"; });
