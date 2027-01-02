@@ -2,15 +2,15 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:8957e5&height=220&section=header&text=Daily%20Coding%20Log&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=One%20problem%20at%20a%20time.%20Every%20single%20day.&descAlignY=58&descSize=18" width="100%"/>
 
-<a href="https://github.com/BuildbyArindam"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=2%2C085+solutions+committed+and+counting;8+platforms+%7C+Python+%7C+JavaScript+%7C+Java+%7C+SQL;Consistency+over+intensity+%F0%9F%9A%80"/></a>
+<a href="https://github.com/BuildbyArindam"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=2%2C086+solutions+committed+and+counting;8+platforms+%7C+Python+%7C+JavaScript+%7C+Java+%7C+SQL;Consistency+over+intensity+%F0%9F%9A%80"/></a>
 
-![Solutions](https://img.shields.io/badge/Solutions%20Uploaded-2085-1f6feb?style=for-the-badge&logo=github&logoColor=white)
+![Solutions](https://img.shields.io/badge/Solutions%20Uploaded-2086-1f6feb?style=for-the-badge&logo=github&logoColor=white)
 ![Platforms](https://img.shields.io/badge/Platforms-8-8957e5?style=for-the-badge)
-![Streak](https://img.shields.io/badge/Current%20Streak-6%20days-f78166?style=for-the-badge)
-![Active](https://img.shields.io/badge/Active%20Days-138-3fb950?style=for-the-badge)
+![Streak](https://img.shields.io/badge/Current%20Streak-7%20days-f78166?style=for-the-badge)
+![Active](https://img.shields.io/badge/Active%20Days-139-3fb950?style=for-the-badge)
 ![Hard](https://img.shields.io/badge/Hard%20Solved-614-f85149?style=for-the-badge)
 
-<img src="https://img.shields.io/badge/Python-1679-3776AB?style=for-the-badge&logo=python&logoColor=white" height="40"/>
+<img src="https://img.shields.io/badge/Python-1680-3776AB?style=for-the-badge&logo=python&logoColor=white" height="40"/>
 <img src="https://img.shields.io/badge/C++-260-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" height="40"/>
 <img src="https://img.shields.io/badge/JavaScript-73-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" height="40"/>
 <img src="https://img.shields.io/badge/Java-32-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" height="40"/>
@@ -24,9 +24,9 @@
 
 | 🧮 Solutions in repo | 🟢 Easy | 🟡 Medium | 🔴 Hard | 📅 Active days | 🔥 Longest streak |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| **2,085** | **759** | **656** | **614** | **138** | **81 days** |
+| **2,086** | **760** | **656** | **614** | **139** | **81 days** |
 
-> 📆 Logging window: **15 Aug 2026 → 01 Jan 2027** &nbsp;•&nbsp; Every file has a header with problem link, date, difficulty, topics, approach and complexity.
+> 📆 Logging window: **15 Aug 2026 → 02 Jan 2027** &nbsp;•&nbsp; Every file has a header with problem link, date, difficulty, topics, approach and complexity.
 
 ---
 
@@ -57,9 +57,9 @@
 | 🔵 Codeforces | **1** day | **9** days | 26 | 01 Jan 2027 |
 | 🟤 CodeChef | **0** days | **35** days | 71 | 28 Oct 2026 |
 | 🟣 HackerEarth | **1** day | **40** days | 79 | 01 Jan 2027 |
-| 🟡 Unstop | **2** days | **37** days | 117 | 31 Dec 2026 |
+| 🟡 Unstop | **0** days | **37** days | 117 | 31 Dec 2026 |
 | 🧡 Coding Ninjas (Code360) | **0** days | **7** days | 25 | 03 Oct 2026 |
-| ⚪ freeCodeCamp | **1** day | **14** days | 21 | 01 Jan 2027 |
+| ⚪ freeCodeCamp | **2** days | **14** days | 22 | 02 Jan 2027 |
 
 <img src="https://leetcode-stats-six.vercel.app/?username=0Arindam0_&theme=dark" height="170"/>
 <img src="https://codeforces-readme-stats.vercel.app/api/card?username=mahapatraarindam4&theme=dark" height="170"/>
@@ -77,7 +77,7 @@ Daily-Coding-Log/
     ├── LeetCode/        # 505 solutions
     ├── HackerEarth/     # 373 solutions
     ├── Code360/         # 193 solutions
-    ├── FreeCodeCamp/    # 185 solutions
+    ├── FreeCodeCamp/    # 186 solutions
     ├── Unstop/          # 121 solutions
     ├── Codeforces/      # 109 solutions
     └── GeeksforGeeks/   # 79 solutions
@@ -95,11 +95,11 @@ Daily-Coding-Log/
 | [LeetCode](https://leetcode.com/u/0Arindam0_/) | **505** | `███░░░░░░░░░` 24% | 1,599 | 77 | 91 | 337 | 0 |
 | [HackerEarth](https://www.hackerearth.com/@mahapatraarindam4/) | **373** | `██░░░░░░░░░░` 18% | 154 | 224 | 121 | 15 | 13 |
 | [Code360](https://www.naukri.com/code360/profile/fd676eb2-50b1-413c-aeea-3e8ea44e0a46) | **193** | `█░░░░░░░░░░░` 9% | 111 | 89 | 70 | 34 | 0 |
-| [FreeCodeCamp](https://www.freecodecamp.org/fccdee8d2f5-58e1-4b09-9d09-2e7dafec471b) | **185** | `█░░░░░░░░░░░` 9% | 300 | 117 | 60 | 2 | 6 |
+| [FreeCodeCamp](https://www.freecodecamp.org/fccdee8d2f5-58e1-4b09-9d09-2e7dafec471b) | **186** | `█░░░░░░░░░░░` 9% | 300 | 118 | 60 | 2 | 6 |
 | [Unstop](https://unstop.com/u/arindmah7062) | **121** | `█░░░░░░░░░░░` 6% | 668 | 19 | 58 | 42 | 2 |
 | [Codeforces](https://codeforces.com/profile/mahapatraarindam4) | **109** | `█░░░░░░░░░░░` 5% | 217 | 20 | 50 | 35 | 4 |
 | [GeeksforGeeks](https://www.geeksforgeeks.org/user/subirouynn/) | **79** | `░░░░░░░░░░░░` 4% | 1,315 | 19 | 46 | 12 | 2 |
-| **Total** | **2,085** | | | **759** | **656** | **614** | **56** |
+| **Total** | **2,086** | | | **760** | **656** | **614** | **56** |
 
 _HackerRank (400 solved on the site) has no folder in this repo yet._
 
@@ -107,7 +107,7 @@ _HackerRank (400 solved on the site) has no folder in this repo yet._
 
 ```mermaid
 pie showData title Difficulty distribution (all platforms)
-    "Easy" : 759
+    "Easy" : 760
     "Medium" : 656
     "Hard" : 614
     "Unrated" : 56
@@ -125,13 +125,13 @@ pie showData title Difficulty distribution (all platforms)
 |:--|--:|:--|
 | Arrays & Prefix Sums | **658** | `████████████████████████` |
 | Implementation & Simulation | **575** | `█████████████████████░░░` |
-| Math & Number Theory | **488** | `██████████████████░░░░░░` |
+| Math & Number Theory | **489** | `██████████████████░░░░░░` |
 | Sorting & Searching | **458** | `█████████████████░░░░░░░` |
 | Hashing & Maps | **339** | `████████████░░░░░░░░░░░░` |
 | Strings | **302** | `███████████░░░░░░░░░░░░░` |
 | Trees | **290** | `███████████░░░░░░░░░░░░░` |
 | Greedy | **266** | `██████████░░░░░░░░░░░░░░` |
-| Dynamic Programming | **263** | `██████████░░░░░░░░░░░░░░` |
+| Dynamic Programming | **264** | `██████████░░░░░░░░░░░░░░` |
 | Stacks, Queues & Heaps | **239** | `█████████░░░░░░░░░░░░░░░` |
 | Graphs | **223** | `████████░░░░░░░░░░░░░░░░` |
 | Two Pointers & Sliding Window | **169** | `██████░░░░░░░░░░░░░░░░░░` |
@@ -190,6 +190,7 @@ pie showData title Difficulty distribution (all platforms)
 
 | Date | Platform | Problem | Difficulty | Solution |
 |:--|:--|:--|:--:|:--:|
+| 2027-01-02 | FreeCodeCamp | Nth Fibonacci Number | 🟢 Easy | [Code](https://github.com/BuildbyArindam/Daily-Coding-Log/blob/main/DSA-Practice/FreeCodeCamp/Nth_Fibonacci_Number.py) |
 | 2027-01-01 | GeeksforGeeks | Split into Sorted Subsequences | 🟡 Medium | [Code](https://github.com/BuildbyArindam/Daily-Coding-Log/blob/main/DSA-Practice/GeeksforGeeks/Split_into_Sorted_Subsequences.cpp) |
 | 2027-01-01 | FreeCodeCamp | Resolution Streak | 🟢 Easy | [Code](https://github.com/BuildbyArindam/Daily-Coding-Log/blob/main/DSA-Practice/FreeCodeCamp/Resolution_Streak.py) |
 | 2027-01-01 | HackerEarth | Easy Strong Permutation | 🟢 Easy | [Code](https://github.com/BuildbyArindam/Daily-Coding-Log/blob/main/DSA-Practice/HackerEarth/Easy_Strong_Permutation.cpp) |
@@ -204,23 +205,22 @@ pie showData title Difficulty distribution (all platforms)
 | 2026-12-30 | LeetCode | 2076 Process Restricted Friend Requests | 🔴 Hard | [Code](https://github.com/BuildbyArindam/Daily-Coding-Log/blob/main/DSA-Practice/LeetCode/Hard/2076_Process_Restricted_Friend_Requests.py) |
 | 2026-12-30 | LeetCode | 2060 Check if an Original String Exists Given Two Encoded Strings | 🔴 Hard | [Code](https://github.com/BuildbyArindam/Daily-Coding-Log/blob/main/DSA-Practice/LeetCode/Hard/2060_Check_if_an_Original_String_Exists_Given_Two_Encoded_Strings.py) |
 | 2026-12-30 | LeetCode | 1606 Find Servers That Handled Most Number of Requests | 🔴 Hard | [Code](https://github.com/BuildbyArindam/Daily-Coding-Log/blob/main/DSA-Practice/LeetCode/Hard/1606_Find_Servers_That_Handled_Most_Number_of_Requests.py) |
-| 2026-12-29 | LeetCode | 3348 Smallest Divisible Digit Product II | 🔴 Hard | [Code](https://github.com/BuildbyArindam/Daily-Coding-Log/blob/main/DSA-Practice/LeetCode/Hard/3348_Smallest_Divisible_Digit_Product_II.py) |
 
 ---
 
 ## 🎯 Goals
 
 - [x] Reach 1,000 solutions in this repo
-- [x] Reach 2,000 solutions in this repo (**2,085** so far)
+- [x] Reach 2,000 solutions in this repo (**2,086** so far)
 - [ ] Reach 3,000 solutions in this repo
 - [x] Upload 500 LeetCode solutions (**505** so far)
 - [x] Solve 500 Hard problems across platforms (**614** so far)
 - [ ] Every platform folder at 100+ solutions (lowest: **GeeksforGeeks** with 79)
 - [ ] Practise on 9+ platforms by adding a HackerRank folder (**8** now)
 - [ ] Solve a Codeforces problem rated 3000+ (hardest so far: **2800**)
-- [ ] Keep a 30-day streak (current: **6** days)
+- [ ] Keep a 30-day streak (current: **7** days)
 - [ ] Keep a 100-day streak
-- [ ] Be active on 200 different days (**138** so far)
+- [ ] Be active on 200 different days (**139** so far)
 - [ ] Take part in at least one live contest every week (LeetCode / Codeforces / CodeChef)
 
 ---
@@ -229,7 +229,7 @@ pie showData title Difficulty distribution (all platforms)
 
 *Consistency over intensity — one problem at a time.* 🚀
 
-<sub>Last auto-updated: 01 Jan 2027 by <code>scripts/update_readme.py</code></sub>
+<sub>Last auto-updated: 02 Jan 2027 by <code>scripts/update_readme.py</code></sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8957e5,50:1f6feb,100:0d1117&height=100&section=footer" width="100%"/>
 
